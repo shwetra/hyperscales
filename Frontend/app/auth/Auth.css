@@ -1,0 +1,874 @@
+/* Auth.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.auth-wrapper {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  /* align-items: center;   */
+  justify-content: center;
+  background: linear-gradient(135deg, #0f2b62 0%, #031843 100%);
+  padding: 40px;
+  overflow: hidden;
+}
+
+.auth-container {
+  display: flex;
+  width: 100%;
+  max-width: 1100px;
+  height: 90vh;
+  max-height: 800px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+/* Left Side - Branding */
+.auth-left {
+  flex: 1;
+  background: #FF6822;
+  /* padding: 10px 40px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-left::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  transform: rotate(45deg);
+}
+
+.brand-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.brand-content h1 {
+  font-size: 32px;
+  font-weight: 300;
+  margin-bottom: 4px;
+  opacity: 0.9;
+}
+
+.brand-content h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.brand-content p {
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.brand-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand-features span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+.brand-features span::before {
+  content: '✓';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Right Side - Form */
+.auth-right {
+  flex: 1;
+  padding: 20px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  overflow-y: auto;
+}
+
+.auth-form-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Header */
+.auth-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.auth-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 6px 0;
+}
+
+.auth-header p {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Social Buttons */
+.auth-social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.social-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.google-btn {
+  color: #dc2626;
+}
+
+.google-btn:hover {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.facebook-btn {
+  color: #2563eb;
+}
+
+.facebook-btn:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+/* Divider */
+.auth-divider {
+  position: relative;
+  text-align: center;
+  margin: 18px 0 20px 0;
+}
+
+.auth-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.auth-divider span {
+  position: relative;
+  background: white;
+  padding: 0 14px;
+  font-size: 12px;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-input {
+  padding: 10px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #fafafa;
+  color: #1a1a2e;
+  width: 100%;
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.form-input:focus {
+  border-color: #4f46e5;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* OTP */
+.otp-container {
+  display: flex;
+  gap: 10px;
+}
+
+.otp-input {
+  flex: 1;
+}
+
+.otp-btn {
+  padding: 10px 18px;
+  background: #e0e7ff;
+  color: #4338ca;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.otp-btn:hover {
+  background: #c7d2fe;
+  transform: translateY(-1px);
+}
+
+/* Password */
+.password-container {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #4f46e5;
+}
+
+/* Terms */
+.terms-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.terms-container input[type="checkbox"] {
+  margin-top: 2px;
+  width: 15px;
+  height: 15px;
+  accent-color: #4f46e5;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.terms-container label span {
+  color: #4f46e5;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.terms-container label span:hover {
+  text-decoration: underline;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 4px;
+}
+
+.submit-btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.3);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* Footer */
+.auth-footer {
+  text-align: center;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.auth-footer p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  margin-left: 4px;
+  transition: color 0.3s ease;
+}
+
+.toggle-btn:hover {
+  color: #4338ca;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-container {
+    flex-direction: column;
+    height: 95vh;
+    max-height: none;
+    border-radius: 16px;
+  }
+
+  .auth-left {
+    padding: 30px 25px;
+    min-height: 180px;
+  }
+
+  .auth-left::before {
+    display: none;
+  }
+
+  .brand-content h1 {
+    font-size: 22px;
+  }
+
+  .brand-content h2 {
+    font-size: 28px;
+  }
+
+  .brand-content p {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .brand-features {
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .brand-features span {
+    font-size: 13px;
+  }
+
+  .auth-right {
+    padding: 24px 20px;
+    flex: 1;
+    overflow-y: auto;
+  }
+
+  .auth-form-container {
+    max-width: 100%;
+  }
+
+  .auth-header h2 {
+    font-size: 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-wrapper {
+    padding: 10px;
+  }
+
+  .auth-container {
+    border-radius: 12px;
+    height: 98vh;
+  }
+
+  .auth-left {
+    padding: 20px;
+    min-height: 140px;
+  }
+
+  .auth-right {
+    padding: 20px 16px;
+  }
+
+  .brand-content h1 {
+    font-size: 18px;
+  }
+
+  .brand-content h2 {
+    font-size: 22px;
+  }
+
+  .brand-features span {
+    font-size: 12px;
+  }
+
+  .auth-social {
+    flex-direction: column;
+  }
+
+  .otp-container {
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+
+
+/* ============================================
+   OTP VERIFY CONTAINER
+   ============================================ */
+.otp-verify-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.otp-input {
+  flex: 2;
+}
+
+.verify-otp-btn {
+  flex: 1;
+  padding: 12px 16px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.verify-otp-btn:hover:not(:disabled) {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.verify-otp-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.verify-otp-btn.verified {
+  background: #059669;
+  cursor: default;
+}
+
+/* ============================================
+   OTP ACTIONS
+   ============================================ */
+.otp-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: -5px;
+}
+
+.send-otp-btn {
+  padding: 8px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+
+.send-otp-btn:hover:not(:disabled) {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.send-otp-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.resend-otp-btn {
+  padding: 8px 20px;
+  background: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+
+.resend-otp-btn:hover:not(:disabled) {
+  background: #d97706;
+  transform: translateY(-1px);
+}
+
+.resend-otp-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.otp-verified-badge {
+  color: #059669;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 12px;
+  background: #d1fae5;
+  border-radius: 20px;
+}
+
+.otp-required-message {
+  text-align: center;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: -5px;
+  padding: 8px;
+  background: #fee2e2;
+  border-radius: 6px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 480px) {
+  .otp-verify-container {
+    flex-direction: column;
+  }
+
+  .verify-otp-btn {
+    width: 100%;
+  }
+
+  .otp-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .send-otp-btn,
+  .resend-otp-btn {
+    width: 100%;
+  }
+
+  .otp-verified-badge {
+    text-align: center;
+  }
+}
+
+
+/* ... existing styles ... */
+
+/* ============================================
+   MOBILE + SEND OTP BUTTON - RIGHT SIDE
+   ============================================ */
+.mobile-otp-wrapper {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  align-items: center;
+}
+
+.mobile-input {
+  flex: 1;
+}
+
+.send-otp-btn-right {
+  padding: 10px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-width: 80px;
+}
+
+.send-otp-btn-right:hover:not(:disabled) {
+  background: #4338ca;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.send-otp-btn-right:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.verified-badge {
+  padding: 8px 16px;
+  background: #10b981;
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ============================================
+   OTP STATUS
+   ============================================ */
+.otp-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.otp-sent-text {
+  color: #059669;
+  font-weight: 500;
+}
+
+.otp-timer {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.otp-verified-text {
+  padding: 8px 14px;
+  background: #d1fae5;
+  color: #059669;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ============================================
+   OTP VERIFY CONTAINER
+   ============================================ */
+.otp-verify-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.otp-input {
+  flex: 1;
+}
+
+.verify-otp-btn {
+  padding: 10px 24px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.verify-otp-btn:hover:not(:disabled) {
+  background: #059669;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.verify-otp-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================
+   OTP REQUIRED MESSAGE
+   ============================================ */
+.otp-required-message {
+  text-align: center;
+  color: #dc2626;
+  font-size: 13px;
+  padding: 8px;
+  background: #fee2e2;
+  border-radius: 8px;
+  margin-top: -5px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 480px) {
+  .mobile-otp-wrapper {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .send-otp-btn-right {
+    width: 100%;
+  }
+
+  .verified-badge {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .otp-verify-container {
+    flex-direction: column;
+  }
+
+  .verify-otp-btn {
+    width: 100%;
+  }
+
+  .otp-status {
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start;
+  }
+}
+
+
+.login-footer-links {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.forgot-password-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+  padding: 5px 0;
+}
+
+.forgot-password-btn:hover {
+  color: #0056b3;
+}
+
+.auth-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.auth-footer p {
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0 4px;
+  transition: color 0.2s ease;
+}
+
+.toggle-btn:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.toggle-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

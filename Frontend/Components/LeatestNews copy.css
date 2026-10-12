@@ -1,0 +1,344 @@
+/* ===========================
+   Hosting Section
+=========================== */
+
+.hosting-section {
+    width: 85%;
+    max-width: 1400px;
+    margin: 80px auto;
+}
+
+/* Hide mobile layout by default */
+.hosting-mobile {
+    display: none;
+}
+
+/* ===========================
+   Top Layout (Desktop)
+=========================== */
+
+.hosting-top {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.hosting-left {
+    text-align: left;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #dcdcdc;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    background: #fff;
+}
+
+.hosting-left h2 {
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #111;
+    margin: 25px 0;
+}
+
+.hosting-left p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+/* ===========================
+   Bottom Cards (Desktop)
+=========================== */
+
+.hosting-bottom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.hosting-card {
+    position: relative;
+    overflow: visible;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 24px;
+    padding: 35px;
+    transition: all .35s ease;
+    text-align: left;
+    cursor: pointer;
+}
+
+.hosting-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .08);
+}
+
+/* Badge */
+
+.badge {
+    position: absolute;
+    top: -15px;
+    right: 25px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+    z-index: 99;
+}
+
+/* Header */
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.icon {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    border-radius: 18px;
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111;
+}
+
+.card-header span {
+    display: block;
+    margin-top: 6px;
+    color: #7b7b7b;
+    font-size: 15px;
+}
+
+/* Description */
+
+.hosting-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Button */
+
+.hosting-card button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    color: #111;
+    transition: .3s;
+    padding: 0;
+}
+
+.hosting-card button:hover {
+    gap: 16px;
+}
+
+.pricing-btn {
+    cursor: pointer;
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width:1200px) {
+
+    .hosting-section {
+        width: 92%;
+    }
+
+    .hosting-top {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hosting-bottom {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hosting-left h2 {
+        font-size: 46px;
+    }
+
+}
+
+/* ===========================
+   Mobile - 2x2 Grid (50% width each)
+=========================== */
+
+@media (max-width:768px) {
+
+    .hosting-section {
+        width: 94%;
+        margin: 60px auto;
+    }
+
+    /* Hide desktop layout on mobile */
+    .hosting-desktop {
+        display: none;
+    }
+
+    /* Show mobile layout - 2 columns with 50% width each */
+    .hosting-mobile {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* 50% - 50% */
+        gap: 15px;
+        width: 100%;
+    }
+
+    .hosting-card {
+        padding: 16px;
+        border-radius: 18px;
+        width: 100%; /* Each card takes full width of its grid cell */
+    }
+
+    .icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        border-radius: 14px;
+    }
+
+    .icon img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .card-header {
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .card-header h3 {
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .card-header span {
+        font-size: 11px;
+        margin-top: 4px;
+        display: none !important; /* Hide subtitle on mobile */
+    }
+
+    .hosting-card p {
+        font-size: 12px;
+        line-height: 1.6;
+        margin-bottom: 16px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3; /* Limit to 3 lines */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .hosting-card button {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .badge {
+        top: -10px;
+        right: 10px;
+        font-size: 9px;
+        padding: 4px 10px;
+        border-radius: 8px;
+    }
+
+    .newspan {
+        display: none !important;
+    }
+}
+
+/* ===========================
+   Small Mobile - Extra small screens
+=========================== */
+
+@media (max-width:420px) {
+
+    .hosting-mobile {
+        gap: 12px;
+    }
+
+    .hosting-card {
+        padding: 12px;
+        border-radius: 14px;
+    }
+
+    .icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        border-radius: 12px;
+    }
+
+    .icon img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .card-header {
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+    .card-header h3 {
+        font-size: 14px;
+    }
+
+    .hosting-card p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+        -webkit-line-clamp: 2; /* Limit to 2 lines on very small screens */
+    }
+
+    .hosting-card button {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .badge {
+        top: -8px;
+        right: 8px;
+        font-size: 8px;
+        padding: 3px 8px;
+        border-radius: 6px;
+    }
+}

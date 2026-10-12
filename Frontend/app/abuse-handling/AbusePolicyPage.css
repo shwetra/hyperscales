@@ -1,0 +1,364 @@
+/* ============================================================
+   ABUSE & ILLEGAL CONTENT HANDLING POLICY — PAGE STYLES
+   All classes prefixed with `abuse-` for zero collisions
+   ============================================================ */
+
+.abuse-policy-page {
+  background: linear-gradient(145deg, #f0f4fa 0%, #e6ecf5 100%);
+  min-height: 100vh;
+  font-family: inherit;
+  color: #1e293b;
+  line-height: 1.65;
+}
+
+/* ---------- Header ---------- */
+.abuse-header {
+  max-width: 900px;
+  margin: 0 auto 3rem auto;
+}
+
+.abuse-title {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: #0b1e3a;
+  margin: 0.5rem 0 1.2rem 0;
+}
+
+.abuse-gradient {
+  background: linear-gradient(135deg, #0f4c81 0%, #1e6f9f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+}
+
+.abuse-lead {
+  font-size: 1.05rem;
+  color: #33475e;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* ---------- Section wrapper ---------- */
+.abuse-section {
+  max-width: 1100px;
+  margin: 0 auto 1.5rem auto;
+  background: #ffffff;
+  border-radius: 1.75rem;
+  padding: 2rem 2.5rem;
+  border: 1px solid #e3ecf5;
+  box-shadow:
+    0 12px 30px -18px rgba(0, 20, 40, 0.15),
+    0 4px 14px -10px rgba(0, 20, 40, 0.08);
+}
+
+/* ---------- Headings ---------- */
+.abuse-h2 {
+  display: flex;
+  align-items: center;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  font-weight: 600;
+  color: #0e2a4b;
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.55rem;
+  border-bottom: 3px solid #d9e6f2;
+}
+
+.abuse-h2 svg {
+  color: #2079c0;
+  flex-shrink: 0;
+}
+
+.abuse-section p {
+  font-size: 1.02rem;
+  color: #2b3f56;
+  margin-bottom: 1rem;
+}
+
+.abuse-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Checklist ---------- */
+.abuse-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.abuse-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 1.02rem;
+  color: #2b3f56;
+  background: #f9fcff;
+  padding: 0.85rem 1.1rem;
+  border-radius: 0.9rem;
+  border: 1px solid #e2eefb;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.abuse-checklist li:hover {
+  transform: translateX(3px);
+  box-shadow: 0 4px 12px rgba(0, 70, 120, 0.07);
+}
+
+.abuse-check-icon {
+  color: #12805c;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  font-size: 1.05rem;
+}
+
+/* ---------- Instruction cards ---------- */
+.abuse-instructions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.abuse-instruction-card {
+  background: linear-gradient(140deg, #f6faff 0%, #eef6fe 100%);
+  padding: 1.35rem 1.5rem;
+  border-radius: 1.25rem;
+  border: 1px solid #d0e3f4;
+  box-shadow: 0 2px 10px rgba(0, 40, 80, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.abuse-instruction-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 70, 120, 0.12);
+}
+
+.abuse-instruction-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0d3c64;
+  margin: 0 0 0.5rem 0;
+}
+
+.abuse-instruction-card p {
+  font-size: 0.97rem;
+  color: #33475e;
+  margin: 0;
+}
+
+/* ---------- Callout (prohibited) ---------- */
+.abuse-callout {
+  border-radius: 1rem;
+  padding: 1.1rem 1.3rem;
+  font-size: 1.02rem;
+  border-left: 6px solid;
+}
+
+.abuse-callout-warn {
+  background: #fff7ed;
+  border-left-color: #dc2626;
+  color: #7c2d12;
+}
+
+.abuse-callout-warn strong {
+  color: #991b1b;
+}
+
+/* ---------- Contact card ---------- */
+.abuse-contact-card {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid #d0e3f4;
+  box-shadow: 0 4px 14px -8px rgba(0, 70, 120, 0.12);
+  margin-top: 1.2rem;
+}
+
+.abuse-contact-header {
+  background: linear-gradient(115deg, #0f4c81 0%, #1e6f9f 100%);
+  color: #ffffff;
+  padding: 0.95rem 1.3rem;
+  font-weight: 600;
+  font-size: 1.02rem;
+  display: flex;
+  align-items: center;
+}
+
+.abuse-contact-body {
+  padding: 1.2rem 1.3rem;
+  background: #f9fcff;
+}
+
+.abuse-contact-line {
+  font-size: 1rem;
+  color: #1e3a5c;
+  margin: 0 0 0.55rem 0;
+}
+
+.abuse-contact-line:last-child {
+  margin-bottom: 0;
+}
+
+.abuse-contact-line strong {
+  color: #0d3c64;
+  margin-right: 0.25rem;
+}
+
+.abuse-mail {
+  color: #2079c0;
+  font-weight: 600;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.abuse-mail:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Bottom CTA ---------- */
+.abuse-cta {
+  max-width: 1100px;
+  margin: 2.5rem auto 0 auto;
+  background: linear-gradient(115deg, #f0f7ff 0%, #e2eefb 100%);
+  border-radius: 1.75rem;
+  padding: 2.2rem 2.4rem;
+  border: 1px solid #c8dff2;
+  box-shadow: 0 8px 22px -10px rgba(0, 70, 120, 0.18);
+  text-align: center;
+}
+
+.abuse-cta-title {
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  color: #0d3c64;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.01em;
+}
+
+.abuse-cta p {
+  max-width: 720px;
+  margin: 0 auto 1.5rem auto;
+  font-size: 1rem;
+  color: #33475e;
+}
+
+.abuse-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #0f4c81 0%, #1e6f9f 100%);
+  color: #ffffff;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  box-shadow: 0 8px 18px -8px rgba(15, 76, 129, 0.5);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.abuse-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -8px rgba(15, 76, 129, 0.6);
+  color: #ffffff;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .abuse-section {
+    padding: 1.75rem 1.9rem;
+    border-radius: 1.5rem;
+  }
+
+  .abuse-cta {
+    padding: 1.9rem 2rem;
+    border-radius: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .abuse-header {
+    margin-bottom: 2.25rem;
+  }
+
+  .abuse-section {
+    padding: 1.5rem 1.4rem;
+    border-radius: 1.35rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .abuse-instructions-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .abuse-checklist li {
+    padding: 0.75rem 0.95rem;
+    font-size: 0.98rem;
+  }
+
+  .abuse-cta {
+    padding: 1.6rem 1.4rem;
+    margin-top: 2rem;
+    border-radius: 1.35rem;
+  }
+
+  .abuse-cta-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .abuse-title {
+    font-size: 1.55rem;
+  }
+
+  .abuse-h2 {
+    font-size: 1.1rem;
+  }
+
+  .abuse-section {
+    padding: 1.25rem 1.1rem;
+    border-radius: 1.15rem;
+  }
+
+  .abuse-section p,
+  .abuse-checklist li,
+  .abuse-contact-line {
+    font-size: 0.96rem;
+  }
+
+  .abuse-contact-header {
+    font-size: 0.96rem;
+    padding: 0.8rem 1.05rem;
+  }
+
+  .abuse-contact-body {
+    padding: 1rem 1.05rem;
+  }
+
+  .abuse-instruction-card h3 {
+    font-size: 1rem;
+  }
+
+  .abuse-instruction-card p {
+    font-size: 0.93rem;
+  }
+
+  .abuse-cta-title {
+    font-size: 1.15rem;
+  }
+
+  .abuse-cta p {
+    font-size: 0.95rem;
+  }
+}

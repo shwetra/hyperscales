@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <title>StayFree · sanitary pads</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background: #fef7fc;
+      color: #2d1b2b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ----- header (sticky) ----- */
+    .header {
+      background: linear-gradient(145deg, #fae1f0 0%, #f5c8e0 100%);
+      padding: 1rem 0;
+      border-bottom: 4px solid #d68bb3;
+      box-shadow: 0 6px 18px rgba(190, 80, 140, 0.12);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .logo-icon {
+      font-size: 2.2rem;
+      color: #a1346b;
+      filter: drop-shadow(0 2px 6px rgba(160, 50, 100, 0.3));
+    }
+    .logo-text {
+      font-weight: 700;
+      font-size: 1.9rem;
+      letter-spacing: -0.5px;
+      color: #3f1d33;
+    }
+    .logo-text span {
+      color: #b3477a;
+      font-weight: 300;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #3f1d33;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      cursor: pointer;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #b3477a;
+      color: #a1346b;
+    }
+    .header-actions {
+      display: flex;
+      gap: 1rem;
+      font-size: 1.3rem;
+    }
+    .header-actions i {
+      cursor: default;
+      color: #4d263b;
+      transition: 0.2s;
+    }
+    .header-actions i:hover {
+      color: #b3477a;
+      transform: scale(1.08);
+    }
+
+    /* ----- slider banner (full width) ----- */
+    .slider-banner {
+      background: #fce1ef;
+      padding: 1.2rem 0 1.8rem;
+      border-bottom: 2px solid #ecc0d6;
+    }
+    .slider-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 1.5rem;
+      padding: 0.5rem 0.2rem 0.8rem;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: #b3477a #f5d5e6;
+    }
+    .slider-track::-webkit-scrollbar {
+      height: 8px;
+    }
+    .slider-track::-webkit-scrollbar-track {
+      background: #f5d5e6;
+      border-radius: 20px;
+    }
+    .slider-track::-webkit-scrollbar-thumb {
+      background: #b3477a;
+      border-radius: 20px;
+    }
+    .slide-card {
+      flex: 0 0 85%;
+      max-width: 600px;
+      scroll-snap-align: start;
+      background: white;
+      border-radius: 40px;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 12px 28px rgba(160, 50, 100, 0.12);
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      border: 1px solid #f7dbe9;
+      transition: 0.2s;
+    }
+    .slide-card i {
+      font-size: 3.2rem;
+      color: #a1346b;
+      background: #fcebf3;
+      padding: 0.8rem;
+      border-radius: 60px;
+    }
+    .slide-text h3 {
+      font-size: 1.4rem;
+      color: #291b24;
+    }
+    .slide-text p {
+      color: #4b2a3e;
+      font-weight: 500;
+    }
+
+    /* ----- sections (home, about, contact, products) ----- */
+    .section {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 1px solid #f0dae7;
+    }
+    .section:last-of-type {
+      border-bottom: none;
+    }
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #3f1d33;
+    }
+    .section-title i {
+      color: #b3477a;
+    }
+
+    /* about */
+    .about-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+    .about-text {
+      flex: 2;
+      min-width: 250px;
+    }
+    .about-text p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #3f2a37;
+    }
+    .about-text .highlight {
+      background: #fcebf3;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      font-weight: 600;
+      color: #a1346b;
+    }
+    .about-icon {
+      flex: 1;
+      min-width: 120px;
+      font-size: 4rem;
+      text-align: center;
+      color: #b3477a;
+      background: #f9e5f0;
+      padding: 1.2rem;
+      border-radius: 60px;
+    }
+
+    /* contact */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      background: #fdf3f8;
+      padding: 1.8rem 2rem;
+      border-radius: 60px;
+      align-items: center;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 1.1rem;
+      background: white;
+      padding: 0.5rem 1.4rem;
+      border-radius: 60px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+      flex: 1 1 180px;
+    }
+    .contact-item i {
+      font-size: 1.7rem;
+      color: #a1346b;
+      width: 2.2rem;
+      text-align: center;
+    }
+    .contact-item .fab.fa-whatsapp {
+      color: #25D366;
+    }
+    .contact-item a {
+      text-decoration: none;
+      color: #2d1b2b;
+      font-weight: 500;
+    }
+
+    /* product grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 2rem 1.5rem;
+    }
+    .product-card {
+      background: white;
+      border-radius: 32px 32px 28px 28px;
+      padding: 1.5rem 1rem 1.8rem;
+      box-shadow: 0 12px 28px rgba(180, 70, 120, 0.10);
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1px solid #f7dbe9;
+      cursor: default;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 32px rgba(170, 70, 120, 0.18);
+      border-color: #d68bb3;
+    }
+    .product-img {
+      font-size: 3.4rem;
+      background: #fcebf3;
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      margin-bottom: 0.6rem;
+      color: #a1346b;
+    }
+    .product-name {
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: #291b24;
+    }
+    .product-desc {
+      font-size: 0.9rem;
+      color: #5f3d51;
+      padding: 0 0.2rem;
+      min-height: 2.8rem;
+    }
+    .product-price {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #a1346b;
+      margin-top: 0.3rem;
+      background: #fcecf4;
+      padding: 0.2rem 1.2rem;
+      border-radius: 60px;
+      display: inline-block;
+    }
+    .product-badge {
+      margin-top: 0.5rem;
+      font-size: 0.75rem;
+      background: #f2d5e4;
+      padding: 0.2rem 1.2rem;
+      border-radius: 30px;
+      color: #3f1d33;
+      font-weight: 600;
+    }
+    .btn-detail {
+      margin-top: 1rem;
+      background: #a1346b;
+      color: white;
+      border: none;
+      padding: 0.5rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.2s;
+      box-shadow: 0 6px 14px rgba(160, 50, 100, 0.2);
+      letter-spacing: 0.3px;
+    }
+    .btn-detail i {
+      margin-right: 6px;
+    }
+    .btn-detail:hover {
+      background: #882c58;
+      transform: scale(0.97);
+    }
+
+    /* modal (detail) */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(30, 10, 22, 0.5);
+      backdrop-filter: blur(4px);
+      z-index: 999;
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-overlay.active {
+      display: flex;
+    }
+    .modal-box {
+      background: white;
+      max-width: 400px;
+      width: 90%;
+      padding: 2rem 1.8rem;
+      border-radius: 48px;
+      text-align: center;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+      position: relative;
+      animation: pop 0.3s ease;
+    }
+    @keyframes pop {
+      0% { transform: scale(0.85); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .modal-box .close-modal {
+      position: absolute;
+      top: 14px;
+      right: 20px;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: #7a4b66;
+      transition: 0.2s;
+      background: none;
+      border: none;
+    }
+    .modal-box .close-modal:hover {
+      color: #a1346b;
+      transform: rotate(90deg);
+    }
+    .modal-box .modal-icon {
+      font-size: 4rem;
+      color: #b3477a;
+      background: #fcebf3;
+      width: 100px;
+      height: 100px;
+      border-radius: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 0.8rem;
+    }
+    .modal-box h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.2rem;
+    }
+    .modal-box .modal-price {
+      font-weight: 700;
+      color: #a1346b;
+      font-size: 1.5rem;
+    }
+    .modal-box .modal-desc {
+      margin: 0.5rem 0 0.8rem;
+      color: #3f2a37;
+    }
+
+    /* footer */
+    .footer {
+      background: #251b22;
+      color: #ecd9e3;
+      padding: 2rem 0 1rem;
+      margin-top: 1.5rem;
+      border-top: 4px solid #b3477a;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .footer h4 {
+      color: #f5c8e0;
+      margin-bottom: 0.6rem;
+    }
+    .footer ul {
+      list-style: none;
+    }
+    .footer ul li {
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+    .footer ul li i {
+      width: 1.6rem;
+      color: #d68bb3;
+    }
+    .footer-bottom {
+      border-top: 1px solid #3d2a35;
+      padding-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      color: #b894a6;
+    }
+    .footer-social i {
+      font-size: 1.4rem;
+      margin-left: 0.8rem;
+      color: #cfa3ba;
+      transition: 0.2s;
+      cursor: default;
+    }
+    .footer-social i:hover {
+      color: #f5c8e0;
+      transform: scale(1.1);
+    }
+
+    /* responsive */
+    @media (max-width: 780px) {
+      .header-content { flex-direction: column; gap: 0.6rem; }
+      .nav-links { gap: 1rem; font-size: 1rem; }
+      .slide-card { flex: 0 0 100%; }
+      .contact-grid { flex-direction: column; align-items: stretch; }
+      .about-grid { flex-direction: column; }
+    }
+    @media (max-width: 480px) {
+      .logo-text { font-size: 1.5rem; }
+      .product-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ******************** HEADER ******************** -->
+<header class="header">
+  <div class="container header-content">
+    <div class="logo-area">
+      <i class="fas fa-feather-alt logo-icon"></i>
+      <div class="logo-text">Stay<span>Free</span></div>
+    </div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <i class="fas fa-search"></i>
+      <i class="fas fa-user-circle"></i>
+      <i class="fas fa-shopping-bag"></i>
+    </div>
+  </div>
+</header>
+
+<!-- ******************** SLIDER BANNER ******************** -->
+<section id="home" class="slider-banner">
+  <div class="container">
+    <div class="slider-track">
+      <div class="slide-card"><i class="fas fa-feather-alt"></i><div class="slide-text"><h3>100% organic cotton</h3><p>gentle on skin & planet</p></div></div>
+      <div class="slide-card"><i class="fas fa-recycle"></i><div class="slide-text"><h3>Zero plastic</h3><p>compostable packaging</p></div></div>
+      <div class="slide-card"><i class="fas fa-hand-holding-heart"></i><div class="slide-text"><h3>Period positivity</h3><p>for every body</p></div></div>
+      <div class="slide-card"><i class="fas fa-moon"></i><div class="slide-text"><h3>Overnight protection</h3><p>12h leak-free</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ******************** ABOUT ******************** -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-title"><i class="fas fa-seedling"></i> About StayFree</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p><span class="highlight">StayFree</span> was born from the belief that periods should never hold you back. We craft sanitary pads with <strong>100% organic cotton</strong>, free from toxins, fragrances, and chlorine. Our mission: <em>comfort, confidence, and care</em> — for your body and the environment.</p>
+        <p style="margin-top:0.8rem;">🌱 <strong>Certified B-Corp</strong> · 1% for the planet · made in ethical facilities.</p>
+      </div>
+      <div class="about-icon"><i class="fas fa-female"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ******************** PRODUCTS ******************** -->
+<section id="products" class="section">
+  <div class="container">
+    <div class="section-title"><i class="fas fa-box-open"></i> Our collection</div>
+    <div id="productGrid" class="product-grid"></div>
+  </div>
+</section>
+
+<!-- ******************** CONTACT ******************** -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-title"><i class="fas fa-address-card"></i> Contact us</div>
+    <div class="contact-grid">
+      <div class="contact-item"><i class="fas fa-phone-alt"></i> <a href="tel:+18002345678">+1 (800) 234‑5678</a></div>
+      <div class="contact-item"><i class="fas fa-envelope"></i> <a href="mailto:hello@stayfree.com">hello@stayfree.com</a></div>
+      <div class="contact-item"><i class="fab fa-whatsapp"></i> <a href="#">+1 (800) 987‑6543</a></div>
+      <div class="contact-item"><i class="fas fa-map-pin"></i> 123 Period Lane, NY</div>
+    </div>
+  </div>
+</section>
+
+<!-- ******************** FOOTER ******************** -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>StayFree</h4><ul><li><i class="fas fa-check-circle"></i> organic cotton</li><li><i class="fas fa-recycle"></i> compostable</li><li><i class="fas fa-heart"></i> period positive</li></ul></div>
+      <div><h4>Support</h4><ul><li><i class="fas fa-phone-alt"></i> +1 (800) 234‑5678</li><li><i class="fas fa-envelope"></i> hello@stayfree.com</li><li><i class="fas fa-comment"></i> live chat</li></ul></div>
+      <div><h4>Company</h4><ul><li><i class="fas fa-seedling"></i> mission</li><li><i class="fas fa-users"></i> ambassadors</li><li><i class="fas fa-newspaper"></i> press</li></ul></div>
+      <div><h4>Account</h4><ul><li><i class="fas fa-user"></i> sign in</li><li><i class="fas fa-gift"></i> subscribe</li><li><i class="fas fa-history"></i> orders</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 StayFree · sanitary pads for every body</span><div class="footer-social"><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i><i class="fab fa-tiktok"></i><i class="fab fa-youtube"></i></div></div>
+  </div>
+</footer>
+
+<!-- ******************** MODAL (detail) ******************** -->
+<div id="detailModal" class="modal-overlay">
+  <div class="modal-box">
+    <button class="close-modal" id="closeModalBtn">&times;</button>
+    <div class="modal-icon"><i id="modalIcon" class="fas fa-feather"></i></div>
+    <h3 id="modalName">Product</h3>
+    <div class="modal-price" id="modalPrice">$0.00</div>
+    <div class="modal-desc" id="modalDesc">description</div>
+    <div style="margin-top:0.8rem;"><span class="product-badge" id="modalBadge">featured</span></div>
+    <button class="btn-detail" style="margin-top:1.2rem; background:#b3477a;"><i class="fas fa-shopping-bag"></i> add to bag</button>
+  </div>
+</div>
+
+<!-- ******************** JAVASCRIPT ******************** -->
+<script>
+  (function() {
+    // ----- PRODUCT DATA (array of objects) -----
+    const products = [
+      { id: 1, name: "Cotton Soft", description: "Ultra-thin, breathable, 100% organic cotton top layer. Hypoallergenic.", price: "$8.99", icon: "fa-solid fa-feather", badge: "new" },
+      { id: 2, name: "Active Flex", description: "Flexible wings, sport-proof, extra absorbent core. Stay in place.", price: "$10.49", icon: "fa-solid fa-person-running", badge: "best seller" },
+      { id: 3, name: "Overnight Max", description: "Extra long, 12h protection, with a hint of lavender for comfort.", price: "$12.99", icon: "fa-solid fa-moon", badge: "night" },
+      { id: 4, name: "Teen First", description: "Gentle, smaller size, perfect for first periods. Discreet & soft.", price: "$7.49", icon: "fa-solid fa-seedling", badge: "for teens" },
+      { id: 5, name: "Eco+ Biodegradable", description: "100% plant-based, zero plastic, home-compostable. Earth first.", price: "$14.25", icon: "fa-solid fa-recycle", badge: "eco" },
+      { id: 6, name: "Sensitive Skin", description: "Hypoallergenic, fragrance-free, dermatologist tested. Ultra-gentle.", price: "$9.99", icon: "fa-solid fa-heart", badge: "gentle" }
+    ];
+
+    const grid = document.getElementById('productGrid');
+    const modalOverlay = document.getElementById('detailModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalIcon = document.getElementById('modalIcon');
+    const modalName = document.getElementById('modalName');
+    const modalPrice = document.getElementById('modalPrice');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalBadge = document.getElementById('modalBadge');
+
+    // render products
+    function renderProducts() {
+      let html = '';
+      products.forEach((p, index) => {
+        html += `
+          <div class="product-card" data-index="${index}">
+            <div class="product-img"><i class="${p.icon}"></i></div>
+            <div class="product-name">${p.name}</div>
+            <div class="product-desc">${p.description.slice(0, 35)}…</div>
+            <div class="product-price">${p.price}</div>
+            <div class="product-badge"><i class="fas fa-tag" style="margin-right:4px;"></i>${p.badge}</div>
+            <button class="btn-detail detail-trigger" data-index="${index}"><i class="fas fa-eye"></i> details</button>
+          </div>
+        `;
+      });
+      grid.innerHTML = html;
+
+      // attach event listeners to detail buttons
+      document.querySelectorAll('.detail-trigger').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          const idx = parseInt(this.getAttribute('data-index'), 10);
+          const product = products[idx];
+          if (product) openModal(product);
+        });
+      });
+    }
+
+    // open modal with product details
+    function openModal(product) {
+      modalIcon.className = product.icon;
+      modalName.textContent = product.name;
+      modalPrice.textContent = product.price;
+      modalDesc.textContent = product.description;
+      modalBadge.textContent = product.badge;
+      modalOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // close modal
+    function closeModal() {
+      modalOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // event listeners for modal
+    closeModalBtn.addEventListener('click', closeModal);
+    modalOverlay.addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // init
+    renderProducts();
+  })();
+</script>
+</body>
+</html>

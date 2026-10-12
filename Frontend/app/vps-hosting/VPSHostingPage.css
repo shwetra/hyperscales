@@ -1,0 +1,347 @@
+/* ============================================================
+   CLOUD SOLUTIONS MARKETING SECTION
+   Companion stylesheet — safe to add alongside VPSHostingPage.css
+   ============================================================ */
+
+.cloud-solutions-section {
+  margin-top: 4rem;
+  font-family: inherit;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.cloud-solutions-inner {
+  /* max-width: 1100px; */
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 2rem;
+  padding: 2.75rem 3rem;
+  box-shadow:
+    0 20px 45px -18px rgba(0, 20, 40, 0.18),
+    0 6px 18px -10px rgba(0, 20, 40, 0.12);
+  border: 1px solid #e3ecf5;
+}
+
+/* ---- Title ---- */
+.cloud-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: #0b1e3a;
+  margin: 0 0 1.4rem 0;
+}
+
+.cloud-gradient {
+  background: linear-gradient(135deg, #0f4c81 0%, #1e6f9f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+}
+
+/* ---- Intro callout ---- */
+.cloud-intro {
+  font-size: 1.05rem;
+  background: #f6faff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 1.25rem;
+  margin: 0 0 1.75rem 0;
+  border-left: 6px solid #2079c0;
+  color: #173a5c;
+  font-weight: 450;
+}
+
+/* ---- Section headings ---- */
+.cloud-h3 {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-weight: 600;
+  color: #0e2a4b;
+  margin: 2.4rem 0 0.85rem 0;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid #d9e6f2;
+}
+
+.cloud-solutions-inner p {
+  font-size: 1.02rem;
+  margin-bottom: 1.1rem;
+  color: #2b3f56;
+}
+
+/* ---- Benefit cards ---- */
+.cloud-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.1rem;
+  margin: 1.4rem 0 1.8rem 0;
+}
+
+.cloud-benefit-card {
+  background: #f9fcff;
+  padding: 1.25rem 1.4rem;
+  border-radius: 1.25rem;
+  border: 1px solid #d7e5f2;
+  box-shadow: 0 2px 10px rgba(0, 40, 80, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cloud-benefit-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 70, 120, 0.1);
+}
+
+.cloud-benefit-card h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0d3c64;
+  margin: 0 0 0.55rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cloud-benefit-card h4::before {
+  content: "✓";
+  color: #2079c0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.cloud-benefit-card p {
+  font-size: 0.96rem;
+  margin: 0;
+  color: #33475e;
+}
+
+/* ---- Comparison table ---- */
+.cloud-compare-sub {
+  color: #607089;
+  font-size: 0.98rem;
+  margin-top: -0.4rem;
+}
+
+.cloud-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 1.25rem;
+  border: 1px solid #d7e5f2;
+  box-shadow: 0 2px 10px rgba(0, 40, 80, 0.04);
+  margin: 1.2rem 0 0.5rem 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cloud-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.cloud-table thead {
+  background: linear-gradient(115deg, #eaf3fb 0%, #dceaf8 100%);
+}
+
+.cloud-table th {
+  text-align: left;
+  padding: 0.95rem 1.1rem;
+  font-weight: 600;
+  color: #0d3c64;
+  border-bottom: 2px solid #c8dff2;
+  white-space: nowrap;
+}
+
+.cloud-table th:not(:first-child) {
+  text-align: center;
+  min-width: 130px;
+}
+
+.cloud-table td {
+  padding: 0.85rem 1.1rem;
+  border-bottom: 1px solid #eaf1f8;
+  color: #33475e;
+  vertical-align: middle;
+}
+
+.cloud-table td:not(:first-child) {
+  text-align: center;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cloud-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cloud-table tbody tr:hover {
+  background: #f6faff;
+}
+
+.cloud-yes {
+  color: #12805c;
+}
+
+.cloud-no {
+  color: #b42318;
+}
+
+/* ---- FAQ ---- */
+.cloud-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin: 1.2rem 0 0.5rem 0;
+}
+
+.cloud-faq-item {
+  background: #f9fcff;
+  border: 1px solid #d7e5f2;
+  border-radius: 1rem;
+  padding: 0.85rem 1.15rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cloud-faq-item[open] {
+  background: #f0f7ff;
+  border-color: #b8d5ee;
+}
+
+.cloud-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #0d3c64;
+  font-size: 1rem;
+  list-style: none;
+  position: relative;
+  padding-right: 1.8rem;
+  outline: none;
+}
+
+.cloud-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.cloud-faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.35rem;
+  color: #2079c0;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.cloud-faq-item[open] summary::after {
+  content: "−";
+}
+
+.cloud-faq-item p {
+  margin: 0.75rem 0 0.2rem 0;
+  font-size: 0.96rem;
+  color: #33475e;
+  line-height: 1.6;
+}
+
+/* ---- CTA ---- */
+.cloud-cta {
+  background: linear-gradient(115deg, #f0f7ff 0%, #e2eefb 100%);
+  border-radius: 1.5rem;
+  padding: 1.9rem 2rem;
+  margin-top: 2.5rem;
+  border: 1px solid #c8dff2;
+  box-shadow: 0 8px 18px -8px rgba(0, 70, 120, 0.15);
+}
+
+.cloud-cta-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  color: #0d3c64;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.01em;
+}
+
+.cloud-cta p:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .cloud-solutions-inner {
+    padding: 2.25rem 2rem;
+    border-radius: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cloud-solutions-section {
+    margin-top: 3rem;
+  }
+
+  .cloud-solutions-inner {
+    padding: 1.85rem 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .cloud-benefits {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .cloud-benefit-card {
+    padding: 1.05rem 1.15rem;
+  }
+
+  .cloud-cta {
+    padding: 1.5rem 1.25rem;
+    margin-top: 2rem;
+    border-radius: 1.25rem;
+  }
+
+  .cloud-table {
+    font-size: 0.9rem;
+  }
+
+  .cloud-table th,
+  .cloud-table td {
+    padding: 0.75rem 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cloud-solutions-inner {
+    padding: 1.5rem 1.1rem;
+    border-radius: 1.25rem;
+  }
+
+  .cloud-title {
+    font-size: 1.5rem;
+  }
+
+  .cloud-h3 {
+    font-size: 1.15rem;
+    margin-top: 1.8rem;
+  }
+
+  .cloud-intro {
+    padding: 1rem 1.1rem;
+    font-size: 0.98rem;
+  }
+
+  .cloud-solutions-inner p,
+  .cloud-faq-item p {
+    font-size: 0.96rem;
+  }
+
+  .cloud-faq-item summary {
+    font-size: 0.96rem;
+  }
+
+  .cloud-benefit-card h4 {
+    font-size: 1rem;
+  }
+}

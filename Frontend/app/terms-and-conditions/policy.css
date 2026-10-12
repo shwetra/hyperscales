@@ -1,0 +1,289 @@
+.terms-page {
+  min-height: 100vh;
+  background: #fafafa;
+}
+
+.terms-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.terms-banner-image {
+  width: 100%;
+  /* height: 100%; */
+  /* object-fit: cover; */
+}
+
+.terms-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.terms-banner-overlay h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+
+.terms-banner-overlay p {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+}
+
+.terms-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px 80px;
+}
+
+.terms-content {
+  background: white;
+  padding: 50px 60px;
+  border-radius: 16px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+}
+
+.terms-effective-date {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.terms-intro {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin-bottom: 35px;
+}
+
+.terms-section {
+  margin-bottom: 35px;
+}
+
+.terms-section h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+}
+
+.terms-section p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin-bottom: 12px;
+}
+
+.terms-section p:last-child {
+  margin-bottom: 0;
+}
+
+.terms-company-details {
+  margin-top: 50px;
+  padding-top: 40px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.terms-company-details h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 25px;
+}
+
+.company-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.company-info-item {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 18px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.company-info-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.company-info-value {
+  font-size: 0.95rem;
+  color: #1a1a2e;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.company-info-value a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.company-info-value a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.terms-signature {
+  margin-top: 50px;
+  padding-top: 40px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.signature-block {
+  padding: 30px 35px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  border-left: 4px solid #007bff;
+}
+
+.signature-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+.signature-title {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 15px;
+}
+
+.signature-contact {
+  font-size: 0.95rem;
+  color: #4a4a4a;
+  margin-bottom: 6px;
+}
+
+.signature-contact a {
+  color: #1a1a2e;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.signature-contact a:hover {
+  color: #007bff;
+}
+
+.signature-tagline {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #007bff;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #dee2e6;
+}
+
+@media (max-width: 991px) {
+  .terms-content {
+    padding: 35px 30px;
+  }
+  
+  .company-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .terms-banner {
+    height: 280px;
+  }
+  
+  .terms-banner-overlay h1 {
+    font-size: 2.2rem;
+  }
+  
+  .terms-banner-overlay p {
+    font-size: 1rem;
+  }
+  
+  .terms-container {
+    padding: 30px 15px 60px;
+  }
+  
+  .terms-content {
+    padding: 25px 18px;
+    border-radius: 12px;
+  }
+  
+  .terms-section h2 {
+    font-size: 1.2rem;
+  }
+  
+  .terms-section p {
+    font-size: 0.95rem;
+  }
+  
+  .company-info-item {
+    padding: 12px 15px;
+  }
+  
+  .signature-block {
+    padding: 20px 18px;
+  }
+  
+  .signature-name {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-banner {
+    height: 200px;
+  }
+  
+  .terms-banner-overlay h1 {
+    font-size: 1.6rem;
+  }
+  
+  .terms-banner-overlay p {
+    font-size: 0.85rem;
+  }
+  
+  .terms-content {
+    padding: 18px 12px;
+    border-radius: 10px;
+  }
+  
+  .terms-intro {
+    font-size: 0.95rem;
+  }
+  
+  .terms-section p {
+    font-size: 0.9rem;
+  }
+  
+  .company-info-value {
+    font-size: 0.85rem;
+  }
+  
+  .signature-block {
+    padding: 15px 12px;
+  }
+}

@@ -1,0 +1,329 @@
+/* Footer.css - White Theme */
+
+/* ============================================
+   FOOTER MAIN - White Background
+============================================ */
+.footer {
+    background: #fff;
+    color: #1a1a2e;
+    padding: 60px 0 0 0;
+    border-top: 1px solid #e8ecf1;
+}
+
+/* ============================================
+   FOOTER GRID - 4 Columns
+============================================ */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2.5fr 1.8fr 1.8fr 2.2fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================
+   LOGO & DESCRIPTION
+============================================ */
+.footer-brand-col {
+    gap: 16px;
+}
+
+.footer-logo {
+    margin-bottom: 8px;
+}
+
+.footer-logo-img {
+    object-fit: contain;
+}
+
+.footer-description {
+    color: #4a4a6a;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 20px 0;
+    max-width: 300px;
+}
+
+/* ============================================
+   SOCIAL ICONS - Blue Color
+============================================ */
+.footer-social {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #eef3ff;
+    color: #2563eb;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border: 1px solid #dbe7fe;
+}
+
+.footer-social-link:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-3px);
+    border-color: #2563eb;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* ============================================
+   HEADINGS - Dark Text
+============================================ */
+.footer-heading {
+    color: #1a1a2e;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 30px;
+    height: 2.5px;
+    background: #2563eb;
+    border-radius: 2px;
+}
+
+/* ============================================
+   LINKS - Dark Text
+============================================ */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-link {
+    color: #4a4a6a;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-link:hover {
+    color: #2563eb;
+    transform: translateX(4px);
+}
+
+/* ============================================
+   ADDRESS - Dark Text, Blue Icons
+============================================ */
+.address-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.address-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.address-item i {
+    color: #2563eb;
+    font-size: 18px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.address-item strong {
+    color: #1a1a2e;
+    font-weight: 600;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.address-item p {
+    color: #4a4a6a;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ============================================
+   FOOTER BOTTOM
+============================================ */
+.footer-bottom {
+    padding: 20px 0 25px;
+}
+
+.footer-divider {
+    height: 1px;
+    background: #e8ecf1;
+    margin-bottom: 20px;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-company-name {
+    color: #1a1a2e;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.footer-copyright {
+    color: #6b6b8a;
+    font-size: 13px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+============================================ */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 30px;
+    }
+
+    .footer-brand-col {
+        grid-column: span 2;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+}
+
+/* Mobile Large */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 0 0 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 30px;
+    }
+
+    .footer-brand-col {
+        grid-column: span 1;
+    }
+
+    .footer-heading {
+        font-size: 15px;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+    }
+
+    .footer-heading::after {
+        width: 25px;
+    }
+
+    .footer-link {
+        font-size: 13px;
+    }
+
+    .footer-description {
+        font-size: 13px;
+    }
+
+    .address-item p {
+        font-size: 12px;
+    }
+
+    .footer-social-link {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .footer-company-name {
+        font-size: 12px;
+    }
+
+    .footer-copyright {
+        font-size: 12px;
+    }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+    .footer-grid {
+        gap: 25px;
+    }
+
+    .footer-heading {
+        font-size: 14px;
+    }
+
+    .footer-link {
+        font-size: 12.5px;
+    }
+
+    .footer-description {
+        font-size: 12.5px;
+    }
+
+    .address-item {
+        gap: 10px;
+    }
+
+    .address-item i {
+        font-size: 16px;
+    }
+
+    .address-item strong {
+        font-size: 13px;
+    }
+
+    .address-item p {
+        font-size: 11.5px;
+    }
+
+    .footer-social-link {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .footer-company-name {
+        font-size: 11px;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+    }
+}

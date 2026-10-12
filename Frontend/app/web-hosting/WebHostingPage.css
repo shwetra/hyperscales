@@ -1,0 +1,518 @@
+/* ========== Web Hosting Page Styles - UNIQUE CLASS NAMES ========== */
+
+/* Page Wrapper */
+.wh-page {
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* Plan Cards - UNIQUE: wh-card */
+.wh-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative !important;
+  background: #ffffff;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.wh-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Card Variants */
+.wh-card-free {
+  border: 2px solid #28a745 !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fff4 100%) !important;
+}
+
+.wh-card-popular {
+  border: 2px solid #ffc107 !important;
+  background: linear-gradient(135deg, #ffffff 0%, #fffbf0 100%) !important;
+}
+
+.wh-card-professional {
+  border: 2px solid #17a2b8 !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f0faff 100%) !important;
+}
+
+/* Badges - UNIQUE: wh-badge */
+.wh-badge {
+  position: absolute !important;
+  top: 16px !important;
+  right: 16px !important;
+  z-index: 10 !important;
+}
+
+.wh-badge-popular .wh-badge-label {
+  background: #ffc107 !important;
+  color: #000 !important;
+  font-size: 0.7rem !important;
+  font-weight: 700 !important;
+  padding: 8px 16px !important;
+  border-radius: 50px !important;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+.wh-badge-free .wh-badge-label {
+  background: #28a745 !important;
+  color: #fff !important;
+  font-size: 0.7rem !important;
+  font-weight: 700 !important;
+  padding: 8px 16px !important;
+  border-radius: 50px !important;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+/* Features List - UNIQUE: wh-features-list */
+.wh-features-list li {
+  font-size: 0.85rem !important;
+  color: #374151 !important;
+  padding: 4px 0 !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+}
+
+.wh-features-list li:last-child {
+  border-bottom: none !important;
+}
+
+/* View Button - UNIQUE: wh-view-btn */
+.wh-view-btn {
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  color: #2563eb !important;
+  transition: all 0.2s ease !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
+
+.wh-view-btn:hover {
+  color: #1d4ed8 !important;
+  transform: translateX(4px) !important;
+}
+
+/* Expanded Features - UNIQUE: wh-expanded */
+.wh-expanded {
+  max-height: 300px !important;
+  overflow-y: auto !important;
+  padding-right: 5px !important;
+  background: #f8fafc !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+}
+
+.wh-expanded::-webkit-scrollbar {
+  width: 4px !important;
+}
+
+.wh-expanded::-webkit-scrollbar-thumb {
+  background: #d1d5db !important;
+  border-radius: 10px !important;
+}
+
+.wh-expanded::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.wh-expanded h6 {
+  font-size: 0.75rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  color: #4b5563 !important;
+  margin-top: 8px !important;
+  padding-bottom: 4px !important;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+.wh-expanded h6:first-child {
+  margin-top: 0 !important;
+}
+
+.wh-expanded .wh-features-list li {
+  font-size: 0.75rem !important;
+  padding: 2px 0 !important;
+  border-bottom: none !important;
+}
+
+/* Tier Badges - UNIQUE: wh-tier-* */
+.wh-tier-success {
+  background-color: rgba(22, 163, 74, 0.1) !important;
+  color: #16a34a !important;
+}
+
+.wh-tier-primary {
+  background-color: rgba(37, 99, 235, 0.1) !important;
+  color: #2563eb !important;
+}
+
+.wh-tier-warning {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #d97706 !important;
+}
+
+.wh-tier-info {
+  background-color: rgba(23, 162, 184, 0.1) !important;
+  color: #0e7490 !important;
+}
+
+.wh-tier-danger {
+  background-color: rgba(220, 38, 38, 0.1) !important;
+  color: #dc2626 !important;
+}
+
+/* Card Body */
+.wh-card .card-body {
+  padding: 28px !important;
+}
+
+.wh-card .card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 8px;
+}
+
+.wh-card .fs-3 {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: #2563eb !important;
+}
+
+.wh-card .text-muted {
+  font-size: 0.75rem !important;
+  color: #6b7280 !important;
+}
+
+.wh-card .border-top {
+  border-color: #e5e7eb !important;
+  padding-top: 12px !important;
+}
+
+.wh-card .border-top .text-muted {
+  font-size: 0.7rem !important;
+  color: #9ca3af !important;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .wh-card .card-body {
+    padding: 20px !important;
+  }
+  .wh-card .fs-3 {
+    font-size: 1.5rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .wh-card .card-body {
+    padding: 16px !important;
+  }
+  .wh-card .card-title {
+    font-size: 1rem !important;
+  }
+  .wh-card .fs-3 {
+    font-size: 1.25rem !important;
+  }
+  .wh-badge {
+    top: 10px !important;
+    right: 10px !important;
+  }
+  .wh-badge-popular .wh-badge-label,
+  .wh-badge-free .wh-badge-label {
+    font-size: 0.6rem !important;
+    padding: 4px 10px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .wh-card .card-body {
+    padding: 14px !important;
+  }
+  .wh-features-list li {
+    font-size: 0.75rem !important;
+  }
+  .wh-expanded {
+    max-height: 200px !important;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .wh-page {
+    background: #111827 !important;
+  }
+  .wh-card {
+    background: #1f2937 !important;
+  }
+  .wh-card .card-title {
+    color: #f3f4f6 !important;
+  }
+  .wh-features-list li {
+    color: #d1d5db !important;
+    border-bottom-color: #374151 !important;
+  }
+  .wh-card .text-muted {
+    color: #9ca3af !important;
+  }
+  .wh-expanded {
+    background: #111827 !important;
+  }
+  .wh-expanded h6 {
+    color: #9ca3af !important;
+    border-bottom-color: #374151 !important;
+  }
+  .wh-card-free {
+    background: linear-gradient(135deg, #1f2937 0%, #0f1923 100%) !important;
+  }
+  .wh-card-popular {
+    background: linear-gradient(135deg, #1f2937 0%, #1f1a0a 100%) !important;
+  }
+  .wh-card-professional {
+    background: linear-gradient(135deg, #1f2937 0%, #0a1a23 100%) !important;
+  }
+}
+
+
+
+
+
+
+
+
+/* ============================================================
+   FUTURE-PROOF MARKETING SECTION
+   Append-only styles — safe to add alongside VPSHostingPage.css
+   ============================================================ */
+
+.future-proof-section {
+  margin-top: 4rem;
+  padding: 0;
+  font-family: inherit;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.future-proof-inner {
+  /* max-width: 1100px;  */
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 2rem;
+  padding: 2.75rem 3rem;
+  box-shadow:
+    0 20px 45px -18px rgba(0, 20, 40, 0.18),
+    0 6px 18px -10px rgba(0, 20, 40, 0.12);
+  border: 1px solid #e3ecf5;
+}
+
+/* ---- Title ---- */
+.future-proof-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: #0b1e3a;
+  margin: 0 0 1.4rem 0;
+}
+
+.future-proof-gradient {
+  background: linear-gradient(135deg, #0f4c81 0%, #1e6f9f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+}
+
+/* ---- Intro callout ---- */
+.future-proof-intro {
+  font-size: 1.05rem;
+  background: #f6faff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 1.25rem;
+  margin: 0 0 1.75rem 0;
+  border-left: 6px solid #2079c0;
+  color: #173a5c;
+  font-weight: 450;
+}
+
+/* ---- Section headings (h3) ---- */
+.future-proof-h3 {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-weight: 600;
+  color: #0e2a4b;
+  margin: 2rem 0 0.85rem 0;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid #d9e6f2;
+}
+
+/* ---- Paragraphs ---- */
+.future-proof-inner p {
+  font-size: 1.02rem;
+  margin-bottom: 1.1rem;
+  color: #2b3f56;
+}
+
+/* ---- Bullet list ---- */
+.future-proof-list {
+  list-style: none;
+  margin: 1rem 0 1.5rem 0;
+  padding: 0;
+}
+
+.future-proof-list li {
+  position: relative;
+  padding-left: 1.8rem;
+  margin-bottom: 0.7rem;
+  font-size: 1.02rem;
+  color: #2b3f56;
+}
+
+.future-proof-list li::before {
+  content: "▹";
+  position: absolute;
+  left: 0.15rem;
+  top: 0;
+  color: #2079c0;
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+/* ---- Feature grid ---- */
+.future-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0 1.8rem 0;
+}
+
+.future-proof-item {
+  background: #f9fcff;
+  padding: 1rem 1.2rem;
+  border-radius: 1.1rem;
+  border: 1px solid #d7e5f2;
+  box-shadow: 0 2px 8px rgba(0, 40, 80, 0.04);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: #103a5e;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.future-proof-item::before {
+  content: "✓";
+  font-weight: 700;
+  color: #2079c0;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  line-height: 1.35;
+}
+
+.future-proof-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 70, 120, 0.1);
+}
+
+/* ---- CTA block ---- */
+.future-proof-cta {
+  background: linear-gradient(115deg, #f0f7ff 0%, #e2eefb 100%);
+  border-radius: 1.5rem;
+  padding: 1.9rem 2rem;
+  margin-top: 2.5rem;
+  border: 1px solid #c8dff2;
+  box-shadow: 0 8px 18px -8px rgba(0, 70, 120, 0.15);
+}
+
+.future-proof-cta-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  color: #0d3c64;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.01em;
+}
+
+.future-proof-cta p:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .future-proof-inner {
+    padding: 2.25rem 2rem;
+    border-radius: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .future-proof-section {
+    margin-top: 3rem;
+  }
+
+  .future-proof-inner {
+    padding: 1.85rem 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .future-proof-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .future-proof-item {
+    padding: 0.9rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .future-proof-cta {
+    padding: 1.5rem 1.25rem;
+    margin-top: 2rem;
+    border-radius: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .future-proof-inner {
+    padding: 1.5rem 1.1rem;
+    border-radius: 1.25rem;
+  }
+
+  .future-proof-title {
+    font-size: 1.5rem;
+  }
+
+  .future-proof-h3 {
+    font-size: 1.15rem;
+    margin-top: 1.6rem;
+  }
+
+  .future-proof-intro {
+    padding: 1rem 1.1rem;
+    font-size: 0.98rem;
+  }
+
+  .future-proof-inner p,
+  .future-proof-list li {
+    font-size: 0.96rem;
+  }
+
+  .future-proof-list li::before {
+    font-size: 1.05rem;
+  }
+}

@@ -1,0 +1,100 @@
+
+[2026-10-05T09:00:45.076Z] 📥 Create AutoPay request
+Data: {
+  "clientid": 2,
+  "pid": [
+    17
+  ],
+  "billingcycle": [
+    "monthly"
+  ],
+  "amount": 470.82
+}
+----------------------------------
+
+[2026-10-05T09:00:45.081Z] 📦 Final WHMCS params
+Data: {
+  "clientid": 2,
+  "pid": [
+    17
+  ],
+  "hasConfigOptions": true,
+  "hasCustomFields": true,
+  "hasPriceOverride": false
+}
+----------------------------------
+
+[2026-10-05T09:00:45.086Z] 📡 WHMCS API: AddOrder
+Data: {
+  "params": {
+    "clientid": 2,
+    "paymentmethod": "razorpay",
+    "pid": [
+      17
+    ],
+    "domain": [
+      ""
+    ],
+    "billingcycle": [
+      "monthly"
+    ],
+    "qty": [
+      1
+    ],
+    "configoptions": "YTo1OntzOjI6IjMyIjtpOjY5O3M6MjoiNDMiO2k6OTk7czoyOiI0NCI7aTowO3M6MjoiNDUiO2k6MDtzOjI6IjQ3IjtpOjA7fQ==",
+    "customfields": "YTowOnt9",
+    "firstname": "vijay",
+    "lastname": "Rajput",
+    "email": "vijay.1191987@gmail.com",
+    "phonenumber": "9999273043",
+    "address1": "30/475 Trilok Puri",
+    "city": "Central Delhi",
+    "state": "Delhi",
+    "postcode": "110091",
+    "country": "IN",
+    "hostname": "service-9aad652c"
+  }
+}
+----------------------------------
+
+[2026-10-05T09:00:45.793Z] ❌ WHMCS AddOrder response error
+Data: {
+  "data": {
+    "result": "error",
+    "message": "Invalid IP 103.173.93.156"
+  }
+}
+----------------------------------
+
+[2026-10-05T09:00:45.793Z] ❌ WHMCS AddOrder failed
+Error: Request failed with status code 403
+Stack: AxiosError: Request failed with status code 403
+    at settle (/Users/apple/Desktop/ALL/Backend/node_modules/axios/dist/node/axios.cjs:2216:12)
+    at IncomingMessage.handleStreamEnd (/Users/apple/Desktop/ALL/Backend/node_modules/axios/dist/node/axios.cjs:4062:11)
+    at IncomingMessage.emit (node:events:521:24)
+    at endReadableNT (node:internal/streams/readable:1746:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/Users/apple/Desktop/ALL/Backend/node_modules/axios/dist/node/axios.cjs:5517:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async WhmcsService.apiRequest (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:9:24)
+    at async WhmcsService.addOrder (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:255:12)
+    at async createAutoPaySubscription (/Users/apple/Desktop/ALL/Backend/controller/whmcs.controller.js:2058:20)
+----------------------------------
+
+[2026-10-05T09:00:45.793Z] ❌ AddOrder service error
+Error: Invalid IP 103.173.93.156
+Stack: Error: Invalid IP 103.173.93.156
+    at WhmcsService.apiRequest (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:37:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async WhmcsService.addOrder (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:255:12)
+    at async createAutoPaySubscription (/Users/apple/Desktop/ALL/Backend/controller/whmcs.controller.js:2058:20)
+----------------------------------
+
+[2026-10-05T09:00:45.793Z] ❌ WHMCS Order Creation Failed (AutoPay)
+Error: Invalid IP 103.173.93.156
+Stack: Error: Invalid IP 103.173.93.156
+    at WhmcsService.apiRequest (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:37:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async WhmcsService.addOrder (/Users/apple/Desktop/ALL/Backend/services/whmcs.service.js:255:12)
+    at async createAutoPaySubscription (/Users/apple/Desktop/ALL/Backend/controller/whmcs.controller.js:2058:20)
+----------------------------------

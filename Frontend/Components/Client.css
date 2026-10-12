@@ -1,0 +1,237 @@
+
+/* =========================================================
+   CLIENT SECTION
+========================================================= */
+
+.clients-section {
+    width: 100%;
+    padding: 55px 0;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.clients-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.clients-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.clients-heading h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111111;
+    white-space: nowrap;
+}
+
+.clients-line {
+    width: 60px;
+    height: 1px;
+    background: #d5d5d5;
+}
+
+/* =========================================================
+   SLIDER
+========================================================= */
+
+.clients-slider-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.clients-slider {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: clientSlider 30s linear infinite;
+}
+
+.clients-slider:hover {
+    animation-play-state: paused;
+}
+
+/* =========================================================
+   EACH CLIENT
+========================================================= */
+
+.client-slide {
+    width: 210px;
+    min-width: 210px;
+    height: 130px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   LOGO BOX
+========================================================= */
+
+.client-logo-box {
+    width: 190px;
+    height: 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   LOGO
+
+   IMPORTANT:
+   Use a fixed VISUAL HEIGHT.
+   Width remains automatic so logo doesn't stretch.
+========================================================= */
+
+.client-logo {
+    display: block;
+
+    height: 180px;
+    width: auto;
+
+    max-width: 165px;
+
+    object-fit: contain;
+    object-position: center;
+
+    filter: none;
+    opacity: 1;
+
+    transition: transform 0.3s ease;
+}
+
+/* =========================================================
+   WIDE LOGOS
+
+   Prevent very wide logos from becoming too large.
+========================================================= */
+
+.client-logo[src*="dlf"],
+.client-logo[src*="deloitte"],
+.client-logo[src*="cardekho"] {
+    max-width: 165px;
+}
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.client-logo-box:hover .client-logo {
+    transform: scale(1.05);
+}
+
+/* =========================================================
+   ANIMATION
+========================================================= */
+
+@keyframes clientSlider {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .clients-container {
+        padding: 0 20px;
+    }
+
+    .client-slide {
+        width: 185px;
+        min-width: 185px;
+        height: 120px;
+    }
+
+    .client-logo-box {
+        width: 160px;
+        height: 90px;
+    }
+
+    .client-logo {
+        height: 55px;
+        max-width: 145px;
+    }
+
+    .clients-slider {
+        animation-duration: 25s;
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+    .clients-section {
+        padding: 40px 0;
+    }
+
+    .clients-container {
+        padding: 0 15px;
+    }
+
+    .clients-heading {
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .clients-heading h2 {
+        font-size: 22px;
+    }
+
+    .clients-line {
+        width: 35px;
+    }
+
+    .client-slide {
+        width: 155px;
+        min-width: 155px;
+        height: 105px;
+    }
+
+    .client-logo-box {
+        width: 135px;
+        height: 180px;
+    }
+
+    .client-logo {
+        height: 148px;
+        max-width: 120px;
+    }
+
+    .clients-slider {
+        animation-duration: 20s;
+    }
+}
